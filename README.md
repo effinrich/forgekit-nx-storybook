@@ -1,5 +1,7 @@
 # @effinrich/forgekit-nx-storybook
 
+> **Engine alignment:** Prefer installing [`forgekit-storybook-mcp`](https://npmjs.com/package/forgekit-storybook-mcp) alongside this plugin for the MCP + CLI workflow ([source](https://github.com/effinrich/storybook-mcp)). It is an **optional** peer so existing installs keep working; long term, Nx targets here should delegate generation to that package to avoid three parallel story generators. See [ForgeKit package lineage](https://github.com/effinrich/forgekit/blob/main/docs/package-lineage.md) if you use the monorepo.
+
 A companion plugin for [`@nx/storybook`](https://nx.dev/nx-api/storybook) that auto-generates Storybook stories, interaction tests, Playwright component tests, and accessibility audits from React component analysis.
 
 ## How it works with @nx/storybook

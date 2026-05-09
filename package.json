@@ -39,9 +39,15 @@
   "peerDependencies": {
     "@nx/devkit": ">=19.0.0",
     "@nx/storybook": ">=19.0.0",
+    "forgekit-storybook-mcp": ">=1.2.0",
     "nx": ">=19.0.0",
     "storybook": ">=10.0.0",
     "typescript": ">=5.0.0"
+  },
+  "peerDependenciesMeta": {
+    "forgekit-storybook-mcp": {
+      "optional": true
+    }
   },
   "dependencies": {
     "tslib": "^2.3.0"
